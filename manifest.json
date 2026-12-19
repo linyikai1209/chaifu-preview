@@ -1,0 +1,20 @@
+{
+  "name": "我的柴富",
+  "short_name": "我的柴富",
+  "start_url": "./index.html?ios=1",
+  "display": "standalone",
+  "background_color": "#F7F7F7",
+  "theme_color": "#F7F7F7",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
